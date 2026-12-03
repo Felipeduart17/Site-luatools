@@ -1,0 +1,319 @@
+
+/* CONFIGURAÇÃO GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b12;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* MENU */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 8%;
+    background: #11111b;
+
+    border-bottom: 1px solid #252536;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #9147ff;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #9147ff;
+}
+
+/* INÍCIO */
+
+.inicio {
+    min-height: 600px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 80px 10%;
+    gap: 40px;
+}
+
+.conteudo {
+    max-width: 600px;
+}
+
+.subtitulo {
+    color: #9147ff;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.conteudo h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.conteudo h1 span {
+    color: #9147ff;
+}
+
+.descricao {
+    color: #aaa;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* IMAGEM */
+
+.imagem img {
+    width: 280px;
+    border-radius: 25px;
+    filter: drop-shadow(0 0 30px #9147ff55);
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+
+    background: #9147ff;
+    color: white;
+
+    padding: 16px 28px;
+    border-radius: 10px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #7025db;
+    transform: translateY(-4px);
+}
+
+/* SOBRE */
+
+.sobre {
+    text-align: center;
+    padding: 100px 15%;
+    background: #11111b;
+}
+
+.sobre h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.sobre h2 span {
+    color: #9147ff;
+}
+
+.sobre p {
+    color: #aaa;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* DOWNLOAD */
+
+.download {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.card {
+    background: #171725;
+    border: 1px solid #343044;
+
+    max-width: 500px;
+    margin: auto;
+
+    padding: 50px 30px;
+    border-radius: 20px;
+
+    box-shadow: 0 0 30px #9147ff15;
+}
+
+.card h2 {
+    font-size: 35px;
+    color: #9147ff;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #aaa;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.card .aviso {
+    font-size: 12px;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #11111b;
+    color: #777;
+    border-top: 1px solid #252536;
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .conteudo h1 {
+        font-size: 35px;
+    }
+
+    .imagem img {
+        width: 200px;
+    }
+
+    .sobre {
+        padding: 70px 8%;
+    }
+
+}
+
+/* SEÇÃO DO MAGO */
+
+.mago {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+
+    padding: 80px 10%;
+    background: #11111b;
+
+    border-top: 1px solid #29243a;
+}
+
+.mago-texto {
+    max-width: 450px;
+}
+
+.frase-destaque {
+    color: #9147ff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.mago-texto h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.mago-texto p {
+    color: #ccc;
+    font-size: 20px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.autor {
+    display: block;
+    color: #9147ff;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.mago-imagem img {
+    width: 300px;
+    border-radius: 15px;
+
+    border: 2px solid #9147ff;
+
+    box-shadow: 0 0 25px #9147ff55;
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+    .mago {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .mago-imagem img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+.goty {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.goty h2 {
+    color: white;
+    margin: 25px 0;
+}
+
+.goty img {
+    border-radius: 10px;
+}
+
+.jogos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.jogos img {
+    width: 180px;
+    height: 240px;
+    object-fit: cover;
+}
